@@ -1,0 +1,104 @@
+/* ai-shopper.css – ShopGenie */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Inter', sans-serif; background: #f5f3ff; color: #1e1b4b; display: flex; min-height: 100vh; }
+.sidebar { width: 220px; background: #fff; border-right: 1px solid #e5e7eb; display: flex; flex-direction: column; position: fixed; height: 100vh; top: 0; left: 0; z-index: 100; transition: left 0.3s; }
+.sidebar-logo { display: flex; align-items: center; gap: 8px; padding: 18px 16px; font-size: 1.1rem; font-weight: 700; color: #6d28d9; border-bottom: 1px solid #f3f4f6; }
+.sidebar-logo span:first-child { font-size: 1.4rem; }
+nav { flex: 1; padding: 12px; display: flex; flex-direction: column; gap: 2px; }
+.nav-link { display: block; padding: 9px 12px; border-radius: 8px; font-size: 0.9rem; font-weight: 500; color: #6b7280; text-decoration: none; transition: background 0.2s, color 0.2s; }
+.nav-link:hover, .nav-link.active { background: #f5f3ff; color: #6d28d9; }
+.sidebar-bottom { padding: 12px; border-top: 1px solid #f3f4f6; }
+.logout-link { color: #dc2626 !important; }
+.logout-link:hover { background: #fef2f2 !important; }
+.main { margin-left: 220px; flex: 1; display: flex; flex-direction: column; }
+.topbar { background: #fff; border-bottom: 1px solid #e5e7eb; padding: 12px 20px; display: flex; align-items: center; gap: 12px; position: sticky; top: 0; z-index: 50; }
+.menu-btn { display: none; background: none; border: none; font-size: 1.3rem; cursor: pointer; color: #6b7280; }
+.page-title { font-size: 1.1rem; font-weight: 700; }
+.topbar-right { margin-left: auto; font-size: 0.875rem; color: #6b7280; }
+.content { padding: 20px; display: flex; flex-direction: column; max-width: 720px; }
+
+/* AI Header */
+.ai-header { display: flex; align-items: center; gap: 16px; background: #fff; border: 1px solid #e5e7eb; border-radius: 10px; padding: 16px 20px; margin-bottom: 16px; }
+.ai-avatar { font-size: 2.5rem; background: #f5f3ff; border-radius: 50%; width: 56px; height: 56px; display: flex; align-items: center; justify-content: center; }
+.ai-header h2 { font-size: 1rem; font-weight: 700; margin-bottom: 3px; }
+.ai-header p { font-size: 0.82rem; color: #6b7280; }
+
+/* Chat Box */
+.chat-box {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 16px;
+    min-height: 320px;
+    max-height: 420px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.chat-msg { display: flex; align-items: flex-start; gap: 10px; }
+.user-msg { flex-direction: row-reverse; }
+.msg-avatar { font-size: 1.4rem; flex-shrink: 0; }
+.msg-bubble {
+    max-width: 75%;
+    padding: 10px 14px;
+    border-radius: 10px;
+    font-size: 0.875rem;
+    line-height: 1.6;
+}
+.ai-msg .msg-bubble   { background: #f5f3ff; color: #1e1b4b; border-bottom-left-radius: 2px; }
+.user-msg .msg-bubble { background: #6d28d9; color: #fff; border-bottom-right-radius: 2px; }
+
+/* Suggestions */
+.suggestions { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; align-items: center; }
+.suggest-label { font-size: 0.78rem; color: #9ca3af; font-weight: 500; }
+.suggest-btn {
+    padding: 6px 12px;
+    border: 1px solid #6d28d9;
+    border-radius: 20px;
+    background: #fff;
+    color: #6d28d9;
+    font-size: 0.78rem;
+    font-family: 'Inter', sans-serif;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.suggest-btn:hover { background: #f5f3ff; }
+
+/* Input row */
+.chat-input-row { display: flex; gap: 10px; }
+.chat-input {
+    flex: 1;
+    padding: 11px 14px;
+    border: 1.5px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-family: 'Inter', sans-serif;
+    outline: none;
+    background: #fff;
+}
+.chat-input:focus { border-color: #6d28d9; }
+.btn-send {
+    padding: 11px 20px;
+    background: #6d28d9;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    font-family: 'Inter', sans-serif;
+    cursor: pointer;
+    transition: background 0.2s;
+    white-space: nowrap;
+}
+.btn-send:hover { background: #5b21b6; }
+
+@media (max-width: 768px) {
+    .sidebar { left: -220px; }
+    .sidebar.open { left: 0; }
+    .main { margin-left: 0; }
+    .menu-btn { display: block; }
+    .content { max-width: 100%; }
+}

@@ -1,0 +1,361 @@
+/* =============================================
+   login.css – ShopGenie Login Page
+   ============================================= */
+
+/* Google Font is loaded in the HTML */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f5f3ff;
+    color: #1e1b4b;
+    min-height: 100vh;
+}
+
+/* ---- Main Layout ---- */
+.login-page {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* ---- Left Panel (Branding) ---- */
+.left-panel {
+    width: 45%;
+    background: linear-gradient(160deg, #6d28d9, #4f46e5);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 48px;
+}
+
+.brand {
+    max-width: 380px;
+}
+
+/* Logo */
+.brand-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 32px;
+}
+
+.logo-icon {
+    font-size: 2rem;
+}
+
+.logo-name {
+    font-size: 1.6rem;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+/* Heading */
+.brand-heading {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.25;
+    margin-bottom: 16px;
+}
+
+/* Description */
+.brand-desc {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    opacity: 0.85;
+    margin-bottom: 32px;
+}
+
+/* Feature list */
+.brand-features {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.brand-features li {
+    font-size: 0.9rem;
+    opacity: 0.9;
+    padding: 10px 14px;
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: 8px;
+}
+
+/* ---- Right Panel (Form) ---- */
+.right-panel {
+    width: 55%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 48px 32px;
+    background: #fff;
+}
+
+.login-box {
+    width: 100%;
+    max-width: 400px;
+}
+
+/* Form header */
+.login-header {
+    margin-bottom: 28px;
+}
+
+.login-header h2 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #1e1b4b;
+    margin-bottom: 6px;
+}
+
+.login-header p {
+    font-size: 0.9rem;
+    color: #6b7280;
+}
+
+/* ---- Form Fields ---- */
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #374151;
+    margin-bottom: 6px;
+}
+
+.form-group input[type="email"],
+.form-group input[type="password"],
+.form-group input[type="text"] {
+    width: 100%;
+    padding: 11px 14px;
+    border: 1.5px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-family: 'Inter', sans-serif;
+    color: #1f2937;
+    background: #f9fafb;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.form-group input:focus {
+    border-color: #6d28d9;
+    background: #fff;
+}
+
+/* Password field wrapper (for toggle button) */
+.password-field {
+    position: relative;
+}
+
+.password-field input {
+    width: 100%;
+    padding: 11px 44px 11px 14px;
+    border: 1.5px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-family: 'Inter', sans-serif;
+    color: #1f2937;
+    background: #f9fafb;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.password-field input:focus {
+    border-color: #6d28d9;
+    background: #fff;
+}
+
+.toggle-btn {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    padding: 4px;
+    opacity: 0.6;
+}
+
+.toggle-btn:hover {
+    opacity: 1;
+}
+
+/* Error messages */
+.error-msg {
+    display: block;
+    font-size: 0.78rem;
+    color: #dc2626;
+    margin-top: 5px;
+    min-height: 16px;
+}
+
+/* Forgot password link */
+.forgot-link {
+    font-size: 0.8rem;
+    font-weight: 400;
+    color: #6d28d9;
+    text-decoration: none;
+}
+
+.forgot-link:hover {
+    text-decoration: underline;
+}
+
+/* Remember me checkbox */
+.form-check {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 22px;
+}
+
+.form-check label {
+    font-size: 0.875rem;
+    color: #6b7280;
+    cursor: pointer;
+}
+
+/* Submit button */
+.btn-login {
+    width: 100%;
+    padding: 13px;
+    background: #6d28d9;
+    color: #fff;
+    font-size: 0.95rem;
+    font-weight: 600;
+    font-family: 'Inter', sans-serif;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-login:hover {
+    background: #5b21b6;
+}
+
+.btn-login:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+/* Register link */
+.register-link {
+    text-align: center;
+    font-size: 0.875rem;
+    color: #6b7280;
+    margin-top: 22px;
+}
+
+.register-link a {
+    color: #6d28d9;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.register-link a:hover {
+    text-decoration: underline;
+}
+
+/* ---- Divider ---- */
+.divider {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 18px 0;
+    color: #9ca3af;
+    font-size: 0.8rem;
+}
+
+.divider::before,
+.divider::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: #e5e7eb;
+}
+
+/* ---- Google Login Button ---- */
+.btn-google {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 11px 16px;
+    background: #fff;
+    border: 1.5px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    font-family: 'Inter', sans-serif;
+    color: #374151;
+    cursor: pointer;
+    transition: background 0.2s, border-color 0.2s;
+    margin-bottom: 18px;
+}
+
+.btn-google:hover {
+    background: #f9fafb;
+    border-color: #9ca3af;
+}
+
+/* ---- Toast Notification ---- */
+.toast {
+    position: fixed;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%) translateY(80px);
+    background: #1e1b4b;
+    color: #fff;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 0.875rem;
+    opacity: 0;
+    transition: all 0.3s ease;
+    z-index: 999;
+    white-space: nowrap;
+}
+
+.toast.show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+}
+
+/* ---- Responsive: Tablet ---- */
+@media (max-width: 900px) {
+    .left-panel {
+        display: none;
+    }
+
+    .right-panel {
+        width: 100%;
+    }
+}
+
+/* ---- Responsive: Mobile ---- */
+@media (max-width: 480px) {
+    .right-panel {
+        padding: 32px 20px;
+        align-items: flex-start;
+        padding-top: 48px;
+    }
+
+    .login-header h2 {
+        font-size: 1.5rem;
+    }
+}
